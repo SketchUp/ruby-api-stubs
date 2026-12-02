@@ -5,5 +5,5 @@ gemspec
 group :development do
   gem 'rake', '~> 13.2'
   gem 'yard'
-  gem 'yard-sketchup', '>= 1.6.3'
+  gem 'yard-sketchup', '>= 1.6.2'
 end
